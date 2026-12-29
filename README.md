@@ -18,24 +18,25 @@
 
 ## Overview
 
-**Tesseract** is an all-in-one productivity supertool created by [Nitrox](https://nitroxhq.github.io/). Designed for students, creators, and professionals, Tesseract eliminates the fragmentation of modern productivity by unifying your notes, tasks, calendar, time tracking, flashcards, databases, and whiteboards into a single, cohesive experience.
+**tesseract** is your all-in-one productivity supertool.
 
-Instead of forcing your thoughts into isolated silos or rigid folder trees, Tesseract is built on an **object-based** and **file-first** architecture:
+designed for students, creatives, and professionals, Tesseract eliminates the fragmentation of modern productivity software by unifying your notes, tasks, calendar, time tracking, flashcards, databases, and whiteboards into a single, cohesive experience.
 
-- **Object-Based Knowledge:** Connect notes, tasks, projects, and ideas through meaningful relationships rather than rigid folder hierarchies.
-- **File-First Freedom:** Your data belongs to you. Stored locally in open formats with no proprietary vendor lock-in.
-- **Privacy by Design:** Local-first architecture ensures your thoughts stay private and secure on your machine.
-- **Zero-Friction AI:** An unobtrusive assistant designed to accelerate learning, organization, and execution without getting in the way.
+instead of forcing your thoughts into isolated silos or rigid folder trees, Tesseract is built on an **object-based** and **file-first** architecture:
+
+- **object- and tag-based organization:** connect notes, tasks, projects, and ideas through meaningful relationships rather than rigid folder hierarchies - even though folder organization is an option.
+- **file-first architecture:** your data belongs to you. stored locally in open formats with no proprietary vendor lock-in - WITH free sync across devices .
+- **zero-friction ai and integrations:** an unobtrusive assistant designed to accelerate learning, organization, and execution without getting in the way OR replacing real human brain usage / critical thinking or creativity.
 
 ---
 
-## ✨ Features & Consolidated Apps
+## Features
 
-Instead of paying for and context-switching between a dozen fragmented tools, Tesseract brings your entire cognitive stack into one cohesive, local-first interface:
+instead of paying for and context-switching between a dozen subpar tools, Tesseract brings your entire productivity stack into one cohesive, local-first interface.
 
 | Feature | Description | Replaces & Consolidates |
 | :--- | :--- | :--- |
-| 🌳 **Object-Based Organization** | Connect ideas, notes, and tasks through real relationships — not rigid folders. | Capacities, Anytype, Roam Research, Logseq, Obsidian |
+| 🌳 **Object-Based Organization** | connect ideas, notes, and tasks through real relationships with optional folders. | Capacities, Anytype, Roam Research, Logseq, Obsidian |
 | 📝 **Notes** | Rich text and Markdown editor crafted for structuring thoughts effortlessly. | Notion, Obsidian, Bear, Craft, Apple Notes, Evernote |
 | ✅ **Todos, Goals & Habits** | Track daily routines, recurring habits, and long-term milestones in one unified view. | Todoist, Things 3, TickTick, Streaks, Habitica |
 | 📸 **Content Capture** | Universal capture for web clips, inspiration, and articles before they disappear. | Raindrop.io, Cosmos, Fabric, Readwise Reader, Pocket, Pinterest, mymind |
