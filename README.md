@@ -49,45 +49,25 @@ instead of paying for and context-switching between a dozen subpar tools, Tesser
 
 ---
 
-## 🧩 Ecosystem & Extensions
+## Ecosystem & Extensions
 
 ### Tesseract Tab Manager
-A cross-browser companion extension built to eliminate tab clutter, externalize executive function, and group browser tabs into organized contextual spaces *(replaces OneTab, Workona, Toby, and Tabli)*. Preview available at [`tab-manager.html`](tab-manager.html).
+A cross-browser companion extension built to eliminate tab clutter, externalize executive function, and group browser tabs into organized contextual spaces *(could replace OneTab, Workona, Toby, and Tabli)*. Preview available at [`tab-manager.html`](tab-manager.html).
 
 ---
 
-## 🖥️ Platform Roadmap
+## Platform Roadmap
 
 Tesseract is being developed across:
-- 🌐 **Web** (Modern browser application)
+- 🌐 **Web**
 - 💻 **Desktop** (macOS, Windows, Linux)
 - 📱 **Mobile** (iOS & Android)
 
 ---
 
-## 🚀 Running the Landing Page Locally
+## Usage
 
-This repository contains the official landing page and web showcase for Tesseract. ***For now***, it is built with zero build tools or package managers using clean HTML5, CSS3, and ES6 JavaScript.
-
-Because the site dynamically loads [`navbar.html`](navbar.html) via `fetch()`, run it through a local HTTP server rather than opening `index.html` via `file://`:
-
-### Using Python
-```bash
-# Python 3
-python -m http.server 8000
-```
-Then visit `http://localhost:8000` in your browser.
-
-### Using Node.js
-```bash
-npx serve .
-# or
-npx live-server
-```
-
-### Using VS Code
-Install the **Live Server** extension, right-click `index.html`, and select **Open with Live Server**.
-
+info coming soon as i work on it lol
 
 ---
 
@@ -101,5 +81,5 @@ Install the **Live Server** extension, right-click `index.html`, and select **Op
 ---
 
 <p align="center">
-  <sub>© 2026 Nitrox. Built with purpose.</sub>
+  <sub>© 2026 Nitrox. making tech human again.</sub>
 </p>
