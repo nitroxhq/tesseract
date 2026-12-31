@@ -110,6 +110,12 @@ part 1.1
 * ai???
 
 
+FUTURE idk
+
+* integration to support editing github docs directly - so all documentaiton is BOTH on github and editable in one’s tesseract workspace
+* nitrox monetezation thru cloud storage - ill prob just start with buying enterprise-grade pcs and getting enterprise internet plan or smth (like jvscholz ig lol)
+
+
 ### all planned
 
 instead of paying for and context-switching between a dozen subpar tools, Tesseract brings your entire productivity stack into one cohesive, local-first interface.
